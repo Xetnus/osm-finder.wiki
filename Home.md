@@ -1,3 +1,5 @@
+For OSM Finder tutorials, visit the [blog](https://xetnus.github.io/blog/).
+
 ## General Usage
 The numbers below correspond to the stages in the application. By clicking the Next button, you either progress to the next stage or the next phase of the same stage.    
 1. Upload the image you want to geolocate. 
