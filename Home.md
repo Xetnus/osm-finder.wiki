@@ -1,4 +1,4 @@
-For OSM Finder tutorials, visit the [blog](https://xetnus.github.io/blog/).
+For OSM Finder tutorials, visit the [blog](https://medium.com/@xetnus).
 
 ## General Usage
 The numbers below correspond to the stages in the application. By clicking the Next button, you either progress to the next stage or the next phase of the same stage.    
