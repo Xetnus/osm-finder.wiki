@@ -5,7 +5,7 @@ OSM Finder's frontend is what makes it possible to generate PostgreSQL queries u
 1. Download the entire project repository.  
       `git clone https://github.com/Xetnus/osm-finder.git`
 
-2. Change your directory: `cd osm-finder`
+2. Change into the directory: `cd osm-finder`
 
 3. Install Node version >= 14.18.0 (if not already installed). Confirm your installation with `node -v`
 
