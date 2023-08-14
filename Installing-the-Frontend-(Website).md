@@ -1,4 +1,4 @@
-## Installing the Frontend (Website)
+## Installing and Hosting the Website Locally
 
 OSM Finder's frontend is what makes it possible to generate PostgreSQL queries using a simple drag-and-drop interface to run in the backend database. Follow the instructions below if you'd like to host the website locally on your computer. This can be useful if you've defined your own custom categories and subcategories (see <**to be written**> for more information). However, most users will be able to simply use the public frontend at https://osm-finder.netlify.app/ without hosting it locally.
 
