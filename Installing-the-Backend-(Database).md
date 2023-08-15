@@ -31,13 +31,15 @@ For the basic installation, simply run this command:
 
 #### Option 2: Advanced Setup
 
-For the advanced installation, you'll need a C compiler, probably GCC. If you built osm2pgsql from source, you'll likely already have gcc installed. If you didn't, you'll have to figure out which C compiler works best for your system and install it. Once installed, run the following command in the main directory of the repository:
+**4.2.1.** For the advanced installation, you'll need a C compiler, probably GCC. If you built osm2pgsql from source, you'll likely already have gcc installed. If you didn't, you'll have to figure out which C compiler works best for your system and install it. Once installed, run the following command in the main directory of the repository:
 
     gcc -shared -fPIC -I/usr/include/lua5.3 -llua5.3 -o shapeComparison.so shapeComparison.c
 
 This command compiles and links shapeComparison.c so that it can be used by osm2pgsql. Depending on your operating system and version of Lua installed, you may need to change the `-I/usr/include/lua5.3 -llua5.3` part of the command. The `/usr/include/lua5.3` file path is simply the directory that contains `lua.h` and similar Lua v5.3 files. Once you find the same directory on your system, don't forget to prepend the file path with `-I`. The `-llua5.3` part of the command may change to correspond with the Lua version on your system (e.g., `-llua5.4`), or it may just be `-llua`, but it will always be prepended with `-l`.
 
-Finally, once you compile shapeComparison.c without errors, run the following command:
+**4.2.2.** Once you compile shapeComparison.c without errors, find and open `flex.lua` in a text editor. At the top, you should see `shape_comparison = 0`, which disables shapes comparisons by default. Go ahead and change the value to 1 or another option to enable the feature.
+
+**4.2.3.** Finally, run the following command:
 
     osm2pgsql -d osm -U osmuser -x -O flex -S flex.lua washington-latest.osm.pbf
   - Notice the additional `-x` argument that's not present in the basic setup option. This ensures that osm2pgsql doesn't skip any node, even nodes without attributes, which is needed to properly compare shapes.
