@@ -1,4 +1,4 @@
-## How Shapes Are Compared
+## How Shapes Are Filtered
 OSM Finder can help investigators find map features that have unique shapes, such as certain buildings, bodies of water, structures, and more. As of v0.3.2 beta, only closed shapes are supported, so you won't be able to search for winding roads or certain bodies of water that appear in OpenStreetMap data as one-way, directional objects, like many rivers and streams are. However, smaller bodies of water, like ponds and swimming pools, are usually drawn as closed shapes in OpenStreetMap data and thus can be searched.
 
 By default, shape comparisons are disabled in OSM Finder, since they can add hours to the pre-processing stage when creating the database. To learn how to enable them, see <**to be written**>. The pre-processing stage of the shape comparison algorithm was implemented in C instead of Lua to help lessen the time it takes to create the database (in fact, the C implementation was over 10x faster than the Lua implementation). However, for larger US states, it can still add several hours to the pre-processing time.
