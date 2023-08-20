@@ -21,7 +21,7 @@ When setting up the database, you have two options: basic and advanced. For a ba
 ```
 Then, follow the instructions below for either the basic or advanced setup.
 
-#### Option 1: Basic Setup (without shapes)
+#### 4.1. Option 1: Basic Setup (without shapes)
 
 For the basic installation, simply run this command:
 
@@ -29,7 +29,7 @@ For the basic installation, simply run this command:
   - Note: you may need to move files around and change directory/file permissions appropriately to ensure that the postgres user can access `washington-latest.osm.pbf` and `flex.lua`.
   - Note: if you get an error saying "peer authentication failed" when you run the last command, check out the solution at https://stackoverflow.com/a/26735105/1941353, but replace user 'postgres' with 'osmuser'.
 
-#### Option 2: Advanced Setup (with shapes)
+#### 4.2. Option 2: Advanced Setup (with shapes)
 
 **4.2.1.** For the advanced installation, you'll need a C compiler, such as GCC. If you built osm2pgsql from source, you'll likely already have gcc installed. If you didn't, you'll have to figure out which C compiler works best for your system and install it. Once installed, run the following command in the main directory of the repository:
 
