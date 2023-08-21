@@ -11,7 +11,7 @@ The numbers below correspond to the stages in the application. By clicking the N
 
 The final step is to execute that query in a [PostgreSQL backend](https://github.com/Xetnus/osm-finder/wiki/Installing-the-Backend-(Database)). 
 
-### Tips
+## Tips
 The general rule is that the more objects you add to the network, the longer the query will take to execute, oftentimes on an exponential scale. Thus, you’ll want to be very selective on which map items you include in the query and should attempt to include physical features that are more uncommon over features that are somewhat common-place.
 
 When in doubt, it's always safer to enter larger/wider parameters than you think is needed. For instance, enter an angle of 25 ± 10° instead of 25 ± 5°. Also, you should utilize the tagging feature as much as possible. Any tags you enter (e.g. bridge=yes, lanes=4) will decrease the size of the results significantly.
