@@ -6,7 +6,7 @@ For more predictable and accurate results, you should use a coordinate reference
 
 For a more in-depth look into the problems that arise using geographies, geometries, and spatial reference systems, check out [this article](https://postgis.net/workshops/postgis-intro/geography.html).
 
-### DBD Linestrings
+### Disjoint But Directional (DBD) Linestrings
 Due to technical limitations of PostgreSQL, linestrings that intersect are usually preferred over DBD linestrings. If you must enter a DBD linestring, be aware that the entire linestring will be used (as it appears in OpenStreetMap), even though the image you're trying to geolocate may only show a portion of the linestring. This will affect any angles you enter for that linestring.
 To see why this is an issue, take a look at [this linestring](https://www.openstreetmap.org/way/300593937). It's possible that only a fraction of the full linestring is visible in your image. However, if you draw a linestring that represents the portion that's visible to you and then enter an angle to relate it to another object, the actual angle calculated by PostgreSQL will be determined by a straight line drawn between the starting point and ending point of the linestring as it appears in OpenStreetMap. Thus, any angle you enter will likely be different to the angle that PostgreSQL calculates.
 Intersecting linestrings don't have this issue because we compute a small ring around the intersection and then calculate the angle using only the sections of the linestrings that fall within that ring.
