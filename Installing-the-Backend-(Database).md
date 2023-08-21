@@ -8,7 +8,7 @@ When setting up the database, you have two options: basic and advanced. For a ba
 ### 2. Optional: tune your PostgreSQL server.
   - See the instructions here: https://osm2pgsql.org/doc/manual.html#tuning-the-postgresql-server
 
-### 3. Download openstreetmap data for your area of interest.
+### 3. Download OpenStreetMap data for your area of interest.
   - To follow along with the demo, download the data for Washington state at https://download.geofabrik.de/north-america/us.html. 
   - Generally, the .osm.pbf downloads are preferred since they're quicker to process.
 
